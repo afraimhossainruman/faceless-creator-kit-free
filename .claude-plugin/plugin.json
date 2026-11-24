@@ -1,0 +1,10 @@
+{
+  "name": "faceless-creator-kit-free",
+  "version": "1.0.0",
+  "description": "Free sample of the faceless-creator-kit: 2 Claude Code skills for building faceless YouTube channels — preproduction analysis and the faceless channel builder workflow.",
+  "author": {
+    "name": "Ruman"
+  },
+  "license": "MIT",
+  "keywords": ["faceless-video", "youtube", "video-production", "claude-code"]
+}

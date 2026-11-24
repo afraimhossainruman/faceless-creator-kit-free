@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.json",
+  "owner": {
+    "name": "Ruman"
+  },
+  "plugins": [
+    {
+      "name": "faceless-creator-kit-free",
+      "source": "./",
+      "description": "Free sample of the faceless-creator-kit: 2 Claude Code skills for building faceless YouTube channels.",
+      "version": "1.0.0"
+    }
+  ]
+}
