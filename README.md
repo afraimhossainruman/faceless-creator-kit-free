@@ -11,7 +11,7 @@
 
 The full **faceless-creator-kit** has 8 skills, 10 slash commands (`/brainstorm`, `/analyze`, `/plan`, `/script`, `/build-video`, `/qa-video`, `/thumbnail`, `/upload-check`, `/daily-short`, `/link-intake`) and 5 subagents (researcher, scriptwriter, thumbnail-designer, video-qa-reviewer, channel-strategist), covering stick-figure Shorts, Bangla story videos, delivery QA and upload verification too.
 
-> Full kit link (Gumroad) — coming soon. This README will be updated once the paid listing is live.
+> **Get the full kit on Agensi:** [faceless-creator-kit](https://www.agensi.io/skills/faceless-creator-kit) — $5 one-time.
 
 ## Install
 
